@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="frontend/public/hero.png" alt="Pastil ni Liling — Filipino Heritage Franchise Platform" width="560" />
-
-<h1>Pastil ni Liling</h1>
-
-<p><em>Mindanao-inspired comfort food on the plate. A multi-hub franchise ERP, omnichannel POS, and commissary engine behind the counter.</em></p>
+<img src=".github/readme-banner.svg" alt="Pastil ni Liling — Modern Filipino Heritage Franchise Platform" width="100%" />
 
 <table>
   <tr>
