@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="frontend/public/hero.png" alt="Pastil ni Liling — Filipino Heritage Franchise Platform" width="840" />
+<img src="frontend/public/hero.png" alt="Pastil ni Liling — Filipino Heritage Franchise Platform" width="560" />
 
 <h1>Pastil ni Liling</h1>
 
@@ -8,9 +8,9 @@
 
 <table>
   <tr>
-    <td><img src="frontend/public/products/original_chicken_pastil.webp" alt="Original Chicken Pastil" width="230" /></td>
-    <td><img src="frontend/public/products/beef_pastil_overload.webp" alt="Beef Pastil Overload" width="230" /></td>
-    <td><img src="frontend/public/products/bottled_chicken_pastil.webp" alt="Bottled Chicken Pastil" width="230" /></td>
+    <td><img src="frontend/public/products/original_chicken_pastil.webp" alt="Original Chicken Pastil" height="135" /></td>
+    <td><img src="frontend/public/products/beef_pastil_overload.webp" alt="Beef Pastil Overload" height="135" /></td>
+    <td><img src="frontend/public/products/bottled_chicken_pastil.webp" alt="Bottled Chicken Pastil" height="135" /></td>
   </tr>
 </table>
 
